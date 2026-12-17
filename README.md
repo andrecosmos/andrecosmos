@@ -1,5 +1,5 @@
 ## Olá, eu sou o Andre Cosmos! 👋
-### Desenvolvedor de software, amante de programação e tecnologia.
+### Desenvolvedor de software, trabalho e tecnologia.
 
 <br>
 
